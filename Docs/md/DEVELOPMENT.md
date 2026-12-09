@@ -43,7 +43,7 @@ Plugin/NeteaseCloudMusic/
 
 环境：Windows x64、Visual Studio 2022 / 2026、工具集 `v145`、C++20。配置用 **Release | x64**。静态链接 libcurl、jsoncpp、TagLib、zlib。
 
-1. 打开 `Plugin/NeteaseCloudMusic/NeteaseCloudMusic.vcxproj`（本地若仍用根目录工程，打开自己的 slnx 即可）
+1. 打开 `Plugin/NeteaseCloudMusic/NeteaseCloudMusic.vcxproj`
 2. 编出 `NeteaseCloudMusic.dll`
 3. 把 `ncm_api_server.exe` 放到 DLL 同一目录  
    - 现成文件：[`API Server/api-enhanced/precompiled/ncm_api_server.exe`](../../API%20Server/api-enhanced/precompiled/ncm_api_server.exe)  

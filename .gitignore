@@ -1,5 +1,6 @@
 # Visual Studio
 .vs/
+*.slnx
 *.user
 *.suo
 *.aps
